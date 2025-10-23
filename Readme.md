@@ -17,6 +17,15 @@ db.Hosteleria.countDocuments({})
 ```
 
    * b. Mostrar los datos de todos los restaurantes de cocina española (valor “Spanish”). ¿Cuántos restaurantes de este tipo de cocina hay en la colección? ¿Cuántos restaurantes sobre el total suponen los restaurantes de cocina española?
+
+```
+db.Hosteleria.find({ cuisine: "Spanish" })
+```
+```
+db.Hosteleria.countDocuments({ cuisine: "Spanish" })
+```
+(1707 / 25359) * 100
+
    * c. Mostrar los nombres de todos los restaurantes de cocina portuguesa (valor “Portuguese”) que se encuentren en el barrio de “Queens”.
    * d. Mostrar el nombre y la dirección de los restaurantes que tengan una valoración mayor de 90 puntos.
    * e. ¿Cuántos restaurantes de cocina española tienen una puntuación menor a 50 puntos?
