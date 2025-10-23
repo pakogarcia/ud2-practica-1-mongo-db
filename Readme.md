@@ -8,8 +8,10 @@
 >   - Crear un contenedor docker.
 
 1. Crear una base de datos MongoDB llamada “db_pract1”, así como una colección con nombre "Hosteleria" en la que importes el contenido del archivo dataset_restaurantes.json
-  Creo la base de datos en Compass e importo los datos ahi mismo
-2. Sobre la base de datos creada anteriormente, realizar las siguientes consultas:
+
+He creado la base de datos en Compass e importo los datos ahi mismo.
+
+3. Sobre la base de datos creada anteriormente, realizar las siguientes consultas:
    * a. Obtén el número total de documentos que se han importado a la colección Restaurantes
 
 ```
@@ -24,10 +26,8 @@ db.Hosteleria.find({ cuisine: "Spanish" })
 ```
 db.Hosteleria,find({ cuisine: "Spanish" }).count()
 ```
-let total = db.Hosteleria.count(); 
-let spanish = db.Hosteleria.find({ cuisine: "Spanish"}).count(); 
-let porcentaje = (spanish/total) * 100; 
-print(`Restaurantes de cocina española: ${spanish} (${porcentaje.toFixed(2)}%) del total.`);
+
+Realizamos la división del resultado del count / total
 
    * c. Mostrar los nombres de todos los restaurantes de cocina portuguesa (valor “Portuguese”) que se encuentren en el barrio de “Queens”.
 
